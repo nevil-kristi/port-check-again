@@ -81,7 +81,7 @@ author = 57417216
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = " git add -A && git commit -m \"checkpoint\" --allow-empty && git tag \"stable-$(date +%Y%m%d-%H%M%S)-replit\" && git push origin --tags"
+args = "git add -A "
 
 [agent]
 stack = "PNPM_WORKSPACE"
