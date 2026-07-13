@@ -1,0 +1,1 @@
+- [Vercel→Replit migration](vercel-migration.md) — key decisions and pitfalls from porting a Next.js portfolio to Vite + React pnpm workspace.
