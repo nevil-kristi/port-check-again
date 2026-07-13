@@ -1,6 +1,6 @@
 export const portfolioConfig = {
   // Basic Information
-  name: "Nevil Kristi",
+  name: "Nevil S Kristi",
   title: "Software Engineer",
   description: "I am a Passionate Software Developer",
   location: "Ramgarh cantt, Jharkhand, India",
@@ -23,14 +23,14 @@ export const portfolioConfig = {
     url: "https://mdtaquiimam.vercel.app",
     twitterHandle: "@md_taqui_imam",
     keywords: [
-      "Nevil Kristi",
+      "Nevil S Kristi",
       "portfolio",
       "web developer",
       "software engineer",
     ],
     authors: [
       {
-        name: "Nevil Kristi",
+        name: "Nevil S Kristi",
         url: "https://github.com/taqui-786",
       },
     ],

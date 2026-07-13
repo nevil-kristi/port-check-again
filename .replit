@@ -76,7 +76,7 @@ BASE_PATH = "/__mockup"
 
 [[workflows.workflow]]
 name = " Tag Stable Checkpoint"
-mode = "sequential"
+mode = "parallel"
 author = 57417216
 
 [[workflows.workflow.tasks]]

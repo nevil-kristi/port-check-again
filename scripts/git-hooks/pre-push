@@ -1,0 +1,5 @@
+#!/bin/bash
+TAG="stable-$(date +%Y%m%d-%H%M%S)-pre-push-replit"
+git tag -a "$TAG" -m "Snapshot before pushing from Replit"
+git push --no-verify origin "$TAG"
+echo "Created and pushed tag: $TAG"
